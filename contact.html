@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | NexGen Consultants</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-2"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">NexGen<span class="dot">.</span></a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="work.html">Work</a>
+            <a href="team.html">Team</a>
+            <a href="contact.html" class="active btn-primary">Get in Touch</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contact-split">
+            <div class="contact-info">
+                <h1>Let's Build the Future.</h1>
+                <p class="subtitle">We are selective about the partners we work with. If you are solving a hard problem,
+                    we want to hear about it.</p>
+
+                <div class="direct-contact glass">
+                    <h3>Direct Access</h3>
+                    <p>For urgent inquiries or partnership proposals:</p>
+                    <a href="mailto:mayankmbumb@gmail.com" class="email-link">mayankmbumb@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper glass">
+                <form class="intake-form"
+                    onsubmit="event.preventDefault(); alert('In a real deployment, this would send an email to mayankmbumb@gmail.com');">
+                    <h3>Project Intake</h3>
+
+                    <div class="form-group">
+                        <label>What are you building?</label>
+                        <select>
+                            <option>AI / LLM Integration</option>
+                            <option>Financial System / HFT</option>
+                            <option>Cloud Infrastructure</option>
+                            <option>Mobile / Web App</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Estimate Budget</label>
+                        <select>
+                            <option>$10k - $50k</option>
+                            <option>$50k - $100k</option>
+                            <option>$100k+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Timeline</label>
+                        <select>
+                            <option>ASAP (< 1 month)</option>
+                            <option>1 - 3 months</option>
+                            <option>3+ months</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Project Details</label>
+                        <textarea placeholder="Tell us about the core challenge..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary full-width">Send Application</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
