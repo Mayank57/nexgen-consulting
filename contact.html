@@ -41,42 +41,56 @@
             </div>
 
             <div class="contact-form-wrapper glass">
-                <form class="intake-form"
-                    onsubmit="event.preventDefault(); alert('In a real deployment, this would send an email to mayankmbumb@gmail.com');">
+                <form class="intake-form" action="https://formspree.io/f/xnnewyaj" method="POST">
                     <h3>Project Intake</h3>
 
                     <div class="form-group">
-                        <label>What are you building?</label>
-                        <select>
-                            <option>AI / LLM Integration</option>
-                            <option>Financial System / HFT</option>
-                            <option>Cloud Infrastructure</option>
-                            <option>Mobile / Web App</option>
-                            <option>Other</option>
+                        <label for="project-type">What are you building?</label>
+                        <select id="project-type" name="project_type" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="AI / LLM Integration">AI / LLM Integration</option>
+                            <option value="Financial System / HFT">Financial System / HFT</option>
+                            <option value="Cloud Infrastructure">Cloud Infrastructure</option>
+                            <option value="Mobile / Web App">Mobile / Web App</option>
+                            <option value="Other">Other</option>
                         </select>
                     </div>
 
                     <div class="form-group">
-                        <label>Estimate Budget</label>
-                        <select>
-                            <option>$10k - $50k</option>
-                            <option>$50k - $100k</option>
-                            <option>$100k+</option>
+                        <label for="budget">Estimate Budget</label>
+                        <select id="budget" name="budget" required>
+                            <option value="" disabled selected>Select a range</option>
+                            <option value="Under $1k">Under $1k</option>
+                            <option value="$1k - $3k">$1k - $3k</option>
+                            <option value="$3k - $5k">$3k - $5k</option>
+                            <option value="$5k - $10k">$5k - $10k</option>
+                            <option value="$10k - $25k">$10k - $25k</option>
+                            <option value="$25k+">$25k+</option>
                         </select>
                     </div>
 
                     <div class="form-group">
-                        <label>Timeline</label>
-                        <select>
-                            <option>ASAP (< 1 month)</option>
-                            <option>1 - 3 months</option>
-                            <option>3+ months</option>
+                        <label for="timeline">Timeline</label>
+                        <select id="timeline" name="timeline" required>
+                            <option value="" disabled selected>Select timeline</option>
+                            <option value="ASAP (< 1 month)">ASAP (< 1 month)</option>
+                            <option value="1 - 3 months">1 - 3 months</option>
+                            <option value="3+ months">3+ months</option>
                         </select>
                     </div>
 
+                    <!-- Hidden field for contact email, assuming you might want to ask for it, 
+                         but since it's not in original design, I'll add a visible email field as it's critical for reply -->
                     <div class="form-group">
-                        <label>Project Details</label>
-                        <textarea placeholder="Tell us about the core challenge..."></textarea>
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="name@company.com" required
+                            style="width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; margin-top: 8px;">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">Project Details</label>
+                        <textarea id="details" name="message" placeholder="Tell us about the core challenge..."
+                            required></textarea>
                     </div>
 
                     <button type="submit" class="btn-primary full-width">Send Application</button>
